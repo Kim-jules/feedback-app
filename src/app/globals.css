@@ -19,8 +19,74 @@
   }
 }
 
+@font-face {
+  font-family: "sulphurPoint";
+  src: url("/fonts/SulphurPoint.ttf");
+}
+
+@font-face {
+  font-family: "porscha";
+  src: url("/fonts/911porscha.ttf");
+}
+
+@font-face {
+  font-family: "crakeTest";
+  src: url("/fonts/craketest.otf");
+}
+
+@font-face {
+  font-family: "jetBrainsMono";
+  src: url("/fonts/JetBrainsMono.ttf");
+}
+
+@font-face {
+  font-family: "funnelDisplay";
+  src: url("/fonts/FunnelDisplay.ttf");
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "funnelDisplay", sans-serif;
 }
+
+.font-crakeTest {
+  font-family: "crakeTest", sans-serif;
+}
+
+.font-jetbrainsMono {
+  font-family: "jetBrainsMono", monospace;
+}
+
+.font-porscha {
+  font-family: "porscha", sans-serif;
+}
+
+.font-sulphurPoint {
+  font-family: "sulphurPoint", sans-serif;
+}
+
+.font-funnelDisplay {
+  font-family: "funnelDisplay", sans-serif;
+}
+
+/* Custom ultra-thin scrollbar */
+.scrollbar-thin-xx {
+  scrollbar-width: thin; /* Firefox */
+  scrollbar-color: rgba(156, 163, 175, 0.5) transparent; /* Firefox */
+}
+
+.scrollbar-thin-xx::-webkit-scrollbar {
+  width: 2px; /* Chrome, Edge, Safari */
+}
+
+.scrollbar-thin-xx::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-thin-xx::-webkit-scrollbar-thumb {
+  background-color: rgba(156, 163, 175, 0.5); 
+  border-radius: 9999px;
+  border: 1px solid transparent; /* optional padding */
+}
+
